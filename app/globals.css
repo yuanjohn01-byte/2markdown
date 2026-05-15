@@ -1,0 +1,155 @@
+@import "tailwindcss";
+@import "katex/dist/katex.min.css";
+@import "highlight.js/styles/github.css";
+
+:root {
+  --background: #ffffff;
+  --foreground: #111827;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+}
+
+html,
+body {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+.seo-pending {
+  background: #fef08a;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+  color: #713f12;
+  padding: 0.05rem 0.18rem;
+}
+
+.cm-editor {
+  height: 100%;
+}
+
+.cm-scroller {
+  font-family: var(--font-geist-mono), ui-monospace, SFMono-Regular, Menlo,
+    Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+}
+
+.prose {
+  color: #0f172a;
+  line-height: 1.7;
+}
+
+.prose :where(h1) {
+  border-bottom: 1px solid #cbd5e1;
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1.2;
+  margin: 0 0 1rem;
+  padding-bottom: 0.55rem;
+}
+
+.prose :where(h2) {
+  border-bottom: 1px solid #e2e8f0;
+  font-size: 1.55rem;
+  font-weight: 700;
+  line-height: 1.25;
+  margin: 1.8rem 0 0.75rem;
+  padding-bottom: 0.35rem;
+}
+
+.prose :where(h3) {
+  font-size: 1.2rem;
+  font-weight: 700;
+  line-height: 1.3;
+  margin: 1.35rem 0 0.45rem;
+}
+
+.prose :where(h4) {
+  font-size: 1rem;
+  font-weight: 700;
+  margin: 1rem 0 0.35rem;
+}
+
+.prose :where(p) {
+  margin: 0 0 0.9rem;
+}
+
+.prose :where(ul, ol) {
+  margin: 0.75rem 0 1rem;
+  padding-left: 1.5rem;
+}
+
+.prose :where(ul) {
+  list-style: disc;
+}
+
+.prose :where(ol) {
+  list-style: decimal;
+}
+
+.prose :where(li) {
+  margin: 0.25rem 0;
+  padding-left: 0.15rem;
+}
+
+.prose :where(strong) {
+  font-weight: 700;
+}
+
+.prose :where(blockquote) {
+  border-left: 4px solid #cbd5e1;
+  color: #475569;
+  margin: 1rem 0;
+  padding-left: 1rem;
+}
+
+.prose :where(code):not(pre code) {
+  background: #f1f5f9;
+  border-radius: 0.25rem;
+  color: #be123c;
+  font-family: var(--font-geist-mono), ui-monospace, SFMono-Regular, Menlo,
+    Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  font-size: 0.9em;
+  padding: 0.1rem 0.25rem;
+}
+
+.prose :where(pre) {
+  overflow: auto;
+  border-radius: 0.5rem;
+  background: #0f172a;
+  color: #f8fafc;
+  padding: 1rem;
+}
+
+.prose :where(table) {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1rem 0;
+  table-layout: auto;
+}
+
+.prose :where(th) {
+  background: #f8fafc;
+  font-weight: 700;
+  text-align: left;
+}
+
+.prose :where(td, th) {
+  border: 1px solid #cbd5e1;
+  padding: 0.55rem 0.7rem;
+  vertical-align: top;
+}
+
+.prose :where(a) {
+  color: #2563eb;
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
